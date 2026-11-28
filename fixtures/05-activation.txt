@@ -1,0 +1,5 @@
+Subscription: paperkite-plus
+Cycle: 2027-01
+Interval: monthly
+
+Thank you for activating your subscription for one month on 2027-01-02. USD 7.00, tax included.

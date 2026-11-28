@@ -1,0 +1,5 @@
+Subscription: paperkite-plus
+Cycle: 2027-01
+Interval: monthly
+
+Your upcoming renewal is scheduled for 2027-01-14 for USD 18.00.

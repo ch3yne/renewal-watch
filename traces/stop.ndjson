@@ -1,0 +1,3 @@
+{"at":"2026-11-27T19:43:01.401Z","runId":"2af9a3a8-7c28-4015-87de-d98fad8bc21f","stage":"ready","model":"local-naive-bayes-v1","estimatedCostUsd":0,"monitor":"inbox","modelUsage":{"requests":0}}
+{"at":"2026-11-27T19:43:01.486Z","runId":"2af9a3a8-7c28-4015-87de-d98fad8bc21f","stage":"tool_start","model":"local-naive-bayes-v1","estimatedCostUsd":0,"tool":"local_classifier","input":"b60ceefeca1d207ee05c6cc2f507e8e339b714b11bbce69df542b9e022d0c60c","attempt":1,"modelUsage":{"requests":1}}
+{"at":"2026-11-27T19:43:01.499Z","runId":"2af9a3a8-7c28-4015-87de-d98fad8bc21f","stage":"stopped","model":"local-naive-bayes-v1","estimatedCostUsd":0,"handled":0}

@@ -1,0 +1,5 @@
+Subscription: paperkite-plus
+Cycle: 2027-01
+Interval: monthly
+
+Paid usage invoice issued 2027-01-02. USD 0.00.

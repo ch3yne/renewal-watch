@@ -1,0 +1,5 @@
+# Agent model and execution
+
+The inbox watcher is the trigger. A worker thread runs a small multinomial Naive Bayes model trained from synthetic English labeled lines declared in `src/extract.ts`. It estimates renewal language likelihood and runs structural evidence extraction. The probability is an uncalibrated model score, not merchant authenticity. Evidence checks require an explicit calendar date, one USD amount, monthly metadata and a candidate above the fixed model threshold. Low-confidence, conditional and ambiguous notices produce a review or are ignored when no renewal is stated. The classifier has no tool permissions, endpoint or external runtime.
+
+The process dispatches two bounded operations: local classification, then transactional SQLite reconciliation and write. Ledger input fingerprints are SHA-256; unique expected keys are subscription and billing cycle. Conflicting evidence stays out of the accepted forecast and appears in a separate review. UTC timestamps and run IDs connect monitor events with the tracked result. This is a new standalone project with no dependency on a live account or a prior agent.
