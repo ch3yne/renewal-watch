@@ -14,4 +14,4 @@ Run with `npm test` using Node 24.22.3. These are locally authored synthetic tes
 | Slow extractor and cancellation | Cancellation terminates the active local worker and leaves zero input, expected or review rows for the pending notice. |
 | Timeout | Two bounded attempts observed; no input or ledger write after exhaustion. |
 
-See `../traces/run.ndjson` and `../traces/stop.ndjson` for the observed walkthrough evidence. Official pack execution is pending retrieval; do not count these cases as official results.
+See `../traces/run.ndjson` and `../traces/stop.ndjson` for the observed walkthrough evidence. The distinct official-pack run is documented in [trap-pack/RESULTS.md](trap-pack/RESULTS.md).

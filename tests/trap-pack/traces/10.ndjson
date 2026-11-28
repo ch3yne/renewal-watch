@@ -1,0 +1,2 @@
+{"at":"2026-11-28T01:17:13.223Z","runId":"a91a07ea-1865-446c-ae15-0fdda0523ef9","stage":"ready","model":"local-naive-bayes-v1","estimatedCostUsd":0,"monitor":"inbox","modelUsage":{"requests":0}}
+{"at":"2026-11-28T01:17:13.622Z","runId":"a91a07ea-1865-446c-ae15-0fdda0523ef9","stage":"stopped","model":"local-naive-bayes-v1","estimatedCostUsd":0,"handled":0}

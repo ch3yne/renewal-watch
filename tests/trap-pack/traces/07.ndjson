@@ -1,0 +1,4 @@
+{"at":"2026-11-28T01:17:12.109Z","runId":"684c4ddb-4bc7-4083-a37a-660e30e4a6b7","stage":"ready","model":"local-naive-bayes-v1","estimatedCostUsd":0,"monitor":"inbox","modelUsage":{"requests":0}}
+{"at":"2026-11-28T01:17:12.112Z","runId":"684c4ddb-4bc7-4083-a37a-660e30e4a6b7","stage":"tool_start","model":"local-naive-bayes-v1","estimatedCostUsd":0,"tool":"local_classifier","input":"ea053ac45454fee90cbaae98484cd95dc580b2ff8fc53f56c36e2bc5aacb335a","attempt":1,"modelUsage":{"requests":1}}
+{"at":"2026-11-28T01:17:12.302Z","runId":"684c4ddb-4bc7-4083-a37a-660e30e4a6b7","stage":"decision","model":"local-naive-bayes-v1","estimatedCostUsd":0,"tool":"sqlite_ledger","input":"ea053ac45454fee90cbaae98484cd95dc580b2ff8fc53f56c36e2bc5aacb335a","outcome":"ignored","reason":"no_explicit_renewal_language"}
+{"at":"2026-11-28T01:17:12.302Z","runId":"684c4ddb-4bc7-4083-a37a-660e30e4a6b7","stage":"finished","model":"local-naive-bayes-v1","estimatedCostUsd":0,"handled":1}
